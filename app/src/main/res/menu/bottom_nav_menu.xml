@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android">
+    <item
+        android:id="@+id/nav_find_courier"
+        android:icon="@drawable/ic_find"
+        android:title="找跑腿" />
+    <item
+        android:id="@+id/nav_my_orders"
+        android:icon="@drawable/ic_orders"
+        android:title="我的订单" />
+    <item
+        android:id="@+id/nav_personal_center"
+        android:icon="@drawable/ic_person"
+        android:title="个人中心" />
+</menu>

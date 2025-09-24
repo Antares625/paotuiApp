@@ -1,0 +1,64 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:padding="16dp">
+
+    <LinearLayout
+        android:orientation="vertical"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content">
+
+        <TextView
+            android:id="@+id/tvOrderIdDetail"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="订单编号"
+            android:textSize="18sp"
+            android:textStyle="bold"
+            android:layout_marginBottom="8dp"/>
+
+        <TextView
+            android:id="@+id/tvPickupDetail"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="取货地点"
+            android:layout_marginBottom="8dp"/>
+
+        <TextView
+            android:id="@+id/tvDropoffDetail"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="送达地点"
+            android:layout_marginBottom="8dp"/>
+
+        <TextView
+            android:id="@+id/tvAmountDetail"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="费用"
+            android:layout_marginBottom="8dp"/>
+
+        <TextView
+            android:id="@+id/tvStatusDetail"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="订单状态"
+            android:layout_marginBottom="16dp"/>
+
+        <Button
+            android:id="@+id/btnConfirmPickup"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="确认取货"
+            android:layout_marginBottom="12dp"/>
+
+        <Button
+            android:id="@+id/btnConfirmDelivery"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="确认送达"/>
+
+    </LinearLayout>
+</ScrollView>

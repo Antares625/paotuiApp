@@ -1,0 +1,95 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="24dp">
+
+        <!-- 页面标题 -->
+        <TextView
+            android:id="@+id/tvFindCourierTitle"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="下单 - 找跑腿"
+            android:textSize="24sp"
+            android:textStyle="bold"
+            android:layout_marginBottom="24dp" />
+
+        <!-- 起点地址输入框 -->
+        <EditText
+            android:id="@+id/etStartAddress"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:hint="请输入取货地址"
+            android:textSize="18sp"
+            android:background="#DDDDDD"
+            android:padding="12dp"
+            android:layout_marginBottom="16dp" />
+        <EditText
+            android:id="@+id/etStartDetail"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:hint="起点详细地址（如楼层、门牌号）"
+            android:textSize="16sp"
+            android:background="#EEEEEE"
+            android:padding="12dp"
+            android:layout_marginBottom="12dp" />
+
+
+        <!-- 终点地址输入框 -->
+        <EditText
+            android:id="@+id/etEndAddress"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:hint="请输入送货地址"
+            android:textSize="18sp"
+            android:background="#DDDDDD"
+            android:padding="12dp"
+            android:layout_marginBottom="16dp" />
+
+        <EditText
+            android:id="@+id/etEndDetail"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:hint="终点详细地址（如楼层、门牌号）"
+            android:textSize="16sp"
+            android:background="#EEEEEE"
+            android:padding="12dp"
+            android:layout_marginBottom="12dp" />
+
+
+        <!-- 订单备注 -->
+        <EditText
+            android:id="@+id/etRemark"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:hint="请输入订单备注（可选）"
+            android:padding="12dp"
+            android:layout_marginBottom="16dp" />
+        <TextView
+            android:id="@+id/tvPrice"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="预计跑腿费：-"
+            android:textColor="@android:color/holo_red_dark"
+            android:textSize="18sp"
+            android:layout_marginBottom="16dp" />
+
+
+        <!-- 下单按钮 -->
+        <Button
+            android:id="@+id/btnPlaceOrder"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="下单"
+            android:backgroundTint="@color/purple_500"
+            android:textColor="@android:color/white" />
+
+
+    </LinearLayout>
+</ScrollView>
